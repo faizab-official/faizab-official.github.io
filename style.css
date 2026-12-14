@@ -7,7 +7,7 @@ button{font:inherit;cursor:pointer;border:0}
 header{background:var(--sky);position:sticky;top:0;z-index:20}
 .nav{display:flex;align-items:center;gap:24px;height:68px}
 .logo{font-family:Anton,sans-serif;font-size:30px;color:#fff;display:flex;align-items:center}
-.logo img{height:46px;width:auto}
+.logo img{height:46px;width:auto;filter:brightness(0) invert(1)}
 .links{display:flex;gap:22px;margin-left:auto;font-weight:500}
 .links a:hover{color:#fff}
 .badge{background:var(--ink);color:#fff;border-radius:99px;font-size:12px;padding:1px 8px;margin-left:4px}
