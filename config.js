@@ -7,7 +7,7 @@ const FIREBASE_CONFIG = {
   messagingSenderId: "821665982828",
   appId: "1:821665982828:web:0ce749490fae9473aa6b49"
 };
-const CLOUDINARY = { cloudName: "YOUR_CLOUD_NAME", uploadPreset: "YOUR_UPLOAD_PRESET" };
+const CLOUDINARY = { cloudName: "udbqvd86", uploadPreset: "faizab_unsigned" };
 const BANNERS = [
   // "https://res.cloudinary.com/.../banner1.jpg"   (1600 x 600 px)
 ];
