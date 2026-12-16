@@ -9,7 +9,11 @@ const FIREBASE_CONFIG = {
 };
 const CLOUDINARY = { cloudName: "udbqvd86", uploadPreset: "faizab_unsigned" };
 const BANNERS = [
-  // "https://res.cloudinary.com/.../banner1.jpg"   (1600 x 600 px)
+  "/pictures/banner1.jpg",
+  "/pictures/banner2.jpg",
+  "/pictures/banner3.jpg",
+  "/pictures/banner4.jpg",
+  "/pictures/banner5.jpg"
 ];
 const PHONE = "01633027430";
 const EMAIL = "faizabofficial2027@gmail.com";
