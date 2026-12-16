@@ -16,7 +16,7 @@
     cur = (n + imgs.length) % imgs.length;
     imgs[cur].classList.add("on"); dots[cur].classList.add("on");
   };
-  const start = () => { clearInterval(timer); timer = setInterval(() => show(cur + 1), 2000); };
+  const start = () => { clearInterval(timer); timer = setInterval(() => show(cur + 1), 3500); };
   dots.forEach((d, i) => d.onclick = () => { show(i); start(); });
   start();
 })();
